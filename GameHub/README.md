@@ -11,8 +11,8 @@ A sidebar hub that loads every game in this repository inside an iframe.
 If your browser blocks `file://` iframes, serve the repo root instead:
 
 ```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000/GameHub/
+python3 -m http.server 8005
+# then visit http://localhost:8005/GameHub/
 ```
 
 ## Games listed

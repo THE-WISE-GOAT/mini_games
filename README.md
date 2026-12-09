@@ -9,8 +9,8 @@ Open `GameHub/index.html` to load the hub, where every game sits behind a sideba
 If your browser blocks iframes on `file://` URLs, serve the folder instead:
 
 ```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000/GameHub/
+python3 -m http.server 8005
+# then visit http://localhost:8005/GameHub/
 ```
 
 ## Games
